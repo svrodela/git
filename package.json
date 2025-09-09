@@ -11,5 +11,10 @@
     "node"
   ],
   "author": "svrodela",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.5.0"
+  }
 }
